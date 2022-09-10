@@ -188,6 +188,25 @@ a /= 2; // 5
 a--; // 4
 ```
 
+## Arrays
+
+```js
+var a = [0, 1, 2];
+
+a[0] = "str";
+
+var i = 0;
+while(i < 6)
+{
+    print(a[i]);
+    i++;
+}
+
+// Expect: str
+// Expect: 1
+// Expect: 2
+```
+
 ## Classes and instances
 
 ### Class Declarations
