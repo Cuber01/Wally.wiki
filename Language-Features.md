@@ -156,7 +156,7 @@ for(;;)
 }
 ```
 
-### Break and Switch
+# Break and Switch
 
 ```js
 while(true)
@@ -175,7 +175,7 @@ while(true)
 print("Reachable.");
 ```
 
-## Syntax sugar
+# Syntax sugar
 
 ```js
 var a = 5;
@@ -188,7 +188,7 @@ a /= 2; // 5
 a--; // 4
 ```
 
-## Arrays
+# Arrays
 
 ```js
 var a = [0, 1, 2];
@@ -207,9 +207,9 @@ while(i < 6)
 // Expect: 2
 ```
 
-## Classes and instances
+# Classes and instances
 
-### Class Declarations
+## Class Declarations
 
 Class declarations can contain methods and a constructor - `init()`. `init()` is called during the creation of an instance from a class. It returns the newly created instance and therefore cannot return a custom value.
 
@@ -230,7 +230,7 @@ class UpperCrust
 
 ```
 
-### Instances
+## Instances
 
 ```js
 class Human
@@ -255,7 +255,7 @@ this.dialogue; // "I have nothing interesting to say."
 
 ```
 
-### Inheritance
+## Inheritance
 
 Inherit methods from other classes. Overriden methods are available using `base.method()` syntax.
 
