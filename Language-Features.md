@@ -215,16 +215,16 @@ Class declarations can contain methods and a constructor - `init()`. `init()` is
 
 ```js
 
-class UpperCrust 
+class Human
 {
     init() 
     {
-        print("I am alive! Where's the butler? Err, goo goo gaa gaa.");
+        print("I am alive!");
     }
 
     quote() // Method declaration
     {
-        print("Why won't we let the poor just eat the other poor?");   
+        print("Bla bla");   
     }
 }
 
